@@ -79,10 +79,10 @@ back.
 
 ### Scope
 
-- AUDIENCE AND PURPOSE: `docs/s3-history-spec.md` is a draft design
-  spec for an internal tool run nightly by one team on the cluster. Its
-  reader is the implementer (a person or an AI session). It must be
-  unambiguous enough to build and test from; it is not an
+- AUDIENCE AND PURPOSE: `docs/s3-history-spec.md` is the accepted
+  design spec for an internal tool run nightly by one team on the
+  cluster. Its reader is the implementer (a person or an AI session).
+  It must be unambiguous enough to build and test from; it is not an
   implementation document.
 - BAR: Report only (a) contradictions between sections; (b) rules that
   would lose or corrupt history, or let a raw catalog be pruned before

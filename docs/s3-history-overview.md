@@ -1,6 +1,6 @@
 # S3 Bucket History — Overview
 
-Status: companion to the draft spec, 2026-11-05.
+Status: companion to the spec, 2026-11-05.
 
 This is an introduction to [`s3-history-spec.md`](s3-history-spec.md),
 the design for a tool that turns nightly S3 bucket listings into a
