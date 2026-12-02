@@ -136,18 +136,21 @@ For advanced users who need to analyze raw catalog data, the S3 objects director
 /hgsc_software/aws-object-search/s3_objects
 ```
 
-These files contain bucket inventory data. To search them directly, remember:
+These files contain bucket inventory data, one file per bucket, named
+`<YYYYMMDD-HHMMSS>-<bucket>.tsv.gz`. Older scans move to
+`archive/YYYY/MM/DD/`, which the `*.tsv.gz` patterns below do not reach. To
+search them directly, remember:
 
 - Files ending in `.gz` are gzip-compressed. Use `zgrep` instead of `grep`:
 
 ```bash
-zgrep "search_pattern" /hgsc_software/aws-object-search/s3_objects/catalog.tsv.gz
+zgrep "search_pattern" /hgsc_software/aws-object-search/s3_objects/*.tsv.gz
 ```
 
 - Alternatively, decompress explicitly before searching:
 
 ```bash
-zcat /hgsc_software/aws-object-search/s3_objects/catalog.tsv.gz | grep "search_pattern"
+zcat /hgsc_software/aws-object-search/s3_objects/*.tsv.gz | grep "search_pattern"
 ```
 
 The `s3_objects/index/` directory contains a Tantivy search index that powers the `search-aws` and `search.py` commands. Unless you are writing a custom query tool, there is no need to access the files in this directory directly.
