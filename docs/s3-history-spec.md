@@ -1,6 +1,6 @@
-# S3 Bucket History — Specification (Draft)
+# S3 Bucket History — Specification
 
-Status: draft for discussion, 2026-10-23.
+Status: accepted for implementation, 2026-11-05.
 
 For an introduction with diagrams and a worked example, see
 [`s3-history-overview.md`](s3-history-overview.md). This spec is

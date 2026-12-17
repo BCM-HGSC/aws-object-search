@@ -15,7 +15,7 @@ collection of S3 buckets.
 - [S3 Bucket History Overview](docs/s3-history-overview.md): an
   introduction to the history design, with diagrams and a worked
   example; read it before the spec
-- [S3 Bucket History Specification](docs/s3-history-spec.md) (draft):
+- [S3 Bucket History Specification](docs/s3-history-spec.md):
   diffing periodic bucket listings into a replayable history of events,
   with its storage format, ingestion, and queries
 

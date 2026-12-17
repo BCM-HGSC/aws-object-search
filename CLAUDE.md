@@ -98,9 +98,11 @@ Production uses versioned deployments via the `deploy` script:
 - `docs/aws-object-search.md`: using the search tools
 - `docs/s3.md`: a basic introduction to S3 and Glacier for users who have never used S3
 
-`docs/s3.md` is deliberately basic, not a complete reference. Keep it to the common path; when reviewing it, do not flag uncommon corner cases or ask for exhaustive coverage of AWS behavior. Notes that suppress specific false-positive review findings are in `.claude/CLAUDE.md`.
+`docs/s3.md` is deliberately basic, not a complete reference. Keep it to the common path; do not add uncommon corner cases or exhaustive coverage of AWS behavior.
 
-`docs/s3-history-spec.md` is the draft spec for a planned tool that diffs periodic bucket listings into a replayable history of events: the events, storage format, ingestion process, and query surface. It is linked from `README.md` under "Design Notes", not with the user guides. `docs/s3-history-overview.md` is its introduction, with diagrams and a worked example; when the spec changes, update the overview to match.
+Before reviewing or critiquing content in this repo, read `REVIEW.md`.
+
+`docs/s3-history-spec.md` is the spec for a planned tool that diffs periodic bucket listings into a replayable history of events: the events, storage format, ingestion process, and query surface. It is linked from `README.md` under "Design Notes", not with the user guides. `docs/s3-history-overview.md` is its introduction, with diagrams and a worked example; when the spec changes, update the overview to match.
 
 ## Code Quality and Validation
 
