@@ -86,6 +86,25 @@ and stop settled findings from coming back.
   spec's "Motivation". Do not re-derive them from production data.
   **Why:** they illustrate scale, not measure it.
 
+### `docs/aws-object-search.md`
+
+- AUDIENCE AND PURPOSE: a user guide for HGSC staff who run
+  `search-aws` on the cluster. Its raw-TSV section is a short pointer
+  for advanced users, not a reference for the catalog format.
+- BAR: Report commands or statements that are wrong for the production
+  layout, so that a user who copies them gets errors or silently misses
+  data. Do not report style.
+- OUT OF SCOPE: robustness of the shell examples (argument-list limits
+  on large globs, odd file names, `zgrep` portability). **Why:** they
+  are pointers for advanced users, not scripts.
+- OUT OF SCOPE: covering `archive/` beyond the one-line note, such as
+  recursive globs or `find` examples. **Why:** the note is the caveat.
+- OUT OF SCOPE: the TSV column schema. **Why:** not a format reference.
+- OUT OF SCOPE: transient states during the nightly scan window, such
+  as two top-level files for a bucket or a catalog still being written.
+  **Why:** they are brief, and the next search after the scan sees the
+  normal layout.
+
 ## Settled
 
 ### Verified: `aws s3 cp` and restored Glacier objects
@@ -155,3 +174,15 @@ lacking `< /dev/null`.
 In `docs/s3.md`, the `sed -n 's|^s3://BUCKET/||p'` command treats any
 `.` in a bucket name as a regex wildcard. The maintainer has decided not
 to address this, since the docs cannot cover everything. Do not flag it.
+
+## Branch: accept-s3-history-spec
+
+Rules for this branch's subject only. Prune once the branch is merged.
+
+### Scope
+
+- OUT OF SCOPE: status wording in the spec and overview ("accepted",
+  the dates), beyond the two files agreeing with each other. **Why:**
+  the status line is a label, not content under review.
+
+### Settled
