@@ -174,15 +174,3 @@ lacking `< /dev/null`.
 In `docs/s3.md`, the `sed -n 's|^s3://BUCKET/||p'` command treats any
 `.` in a bucket name as a regex wildcard. The maintainer has decided not
 to address this, since the docs cannot cover everything. Do not flag it.
-
-## Branch: accept-s3-history-spec
-
-Rules for this branch's subject only. Prune once the branch is merged.
-
-### Scope
-
-- OUT OF SCOPE: status wording in the spec and overview ("accepted",
-  the dates), beyond the two files agreeing with each other. **Why:**
-  the status line is a label, not content under review.
-
-### Settled
